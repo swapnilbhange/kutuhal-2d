@@ -1,0 +1,14 @@
+{
+  "voice": "am_michael", "speed": 1.05, "lead": 0.25, "tail": 2.4,
+  "segments": [
+    { "text": "Why does lightning come before thunder? They start at the same moment.", "pause": 0.7 },
+    { "text": "A flash can heat the air to almost twenty-eight thousand degrees Celsius.", "pause": 0.5 },
+    { "text": "That is about five times hotter than the surface of the Sun.", "pause": 0.7 },
+    { "text": "The hot air expands so fast that it booms. That boom is thunder.", "pause": 0.7 },
+    { "text": "Light reaches you almost at once. Sound needs about three seconds for every kilometre.", "pause": 0.7 },
+    { "text": "So count from the flash to the boom. Six seconds means about two kilometres.", "pause": 0.9 },
+    { "text": "But if you can hear thunder at all, you are close enough to be struck.", "pause": 0.6 },
+    { "text": "Go indoors, and stay there for thirty minutes after the last thunder.", "pause": 0.8 },
+    { "text": "What is the longest gap you have ever counted?", "pause": 1.0 }
+  ]
+}

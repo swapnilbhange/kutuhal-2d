@@ -1,0 +1,64 @@
+{
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.25,
+ "tail": 2.4,
+ "segments": [
+  {
+   "text": "What if everyone on Earth jumped at once? Would the planet move?",
+   "pause": 0.6
+  },
+  {
+   "text": "There are more than eight billion of us.",
+   "pause": 0.5
+  },
+  {
+   "text": "But if we all jump where we stand, most of the pushes cancel out.",
+   "pause": 0.7
+  },
+  {
+   "text": "So bring everyone to one place. Shoulder to shoulder, we would fit in an area about the size of Delhi.",
+   "pause": 0.8
+  },
+  {
+   "text": "Three.",
+   "pause": 0.45
+  },
+  {
+   "text": "Two.",
+   "pause": 0.45
+  },
+  {
+   "text": "One.",
+   "pause": 0.45
+  },
+  {
+   "text": "Everybody, jump!",
+   "pause": 1.3
+  },
+  {
+   "text": "Earth does move. But the shift is over a thousand times smaller than an atom.",
+   "pause": 0.7
+  },
+  {
+   "text": "Why so little? Earth is more than ten trillion times heavier than all of us together.",
+   "pause": 0.7
+  },
+  {
+   "text": "And as we fall back down, Earth drifts right back too.",
+   "pause": 0.7
+  },
+  {
+   "text": "You would hear it, though. Billions of feet would land with a long, loud roar.",
+   "pause": 0.8
+  },
+  {
+   "text": "The real trouble is getting home. Mobile networks would probably crash, and every road would jam.",
+   "pause": 0.8
+  },
+  {
+   "text": "So, if the whole world jumped together, who would you stand next to?",
+   "pause": 1.0
+  }
+ ]
+}

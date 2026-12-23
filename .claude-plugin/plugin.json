@@ -1,0 +1,9 @@
+{
+  "name": "kutuhal-2d",
+  "displayName": "Kutuhal 2D Reel Studio",
+  "version": "0.1.0",
+  "description": "Turns a topic or script into a narrated flat 2D explainer Reel with a customisable cast, original music, sound effects and word-by-word captions.",
+  "author": { "name": "Swapnil Bhange" },
+  "license": "MIT",
+  "keywords": ["video", "reels", "shorts", "2d", "animation", "explainer"]
+}

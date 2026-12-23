@@ -1,0 +1,12 @@
+{
+  "name": "kutuhal",
+  "description": "Video-making plugins from Kutuhal",
+  "owner": { "name": "Swapnil Bhange" },
+  "plugins": [
+    {
+      "name": "kutuhal-2d",
+      "source": "./",
+      "description": "Turns a topic or script into a narrated flat 2D explainer Reel."
+    }
+  ]
+}
