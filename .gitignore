@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Voice models are downloaded, never committed
+*.onnx
+*.bin
+*.tar.bz2
+tts/
+
+# Files made while building a video
+voice.*
+sample.*
+c[0-7].mp4
+c[0-7].tmp.mp4
+final.mp4
+mix.wav
+mix.m4a
+mix_effects.wav
+list.txt
+still.jpg
+sheet.jpg
+
+.DS_Store
